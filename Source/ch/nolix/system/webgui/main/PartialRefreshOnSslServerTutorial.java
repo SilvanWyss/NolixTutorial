@@ -14,7 +14,7 @@ final class PartialRefreshOnSslServerTutorial {
 
   public static void main() {
     // Create a SslServer.
-    final var sslServer = SslServer.forHttpsPortAndDomainAndSSLCertificateFromNolixConfiguration();
+    final var sslServer = SslServer.forHttpsPortAndDomainAndSslCertificateFromNolixConfiguration();
 
     // Add a default Application to the SslServer.
     sslServer.addApplicationWithNameAndInitialSessionClassAndVoidContext(

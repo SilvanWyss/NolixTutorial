@@ -12,8 +12,9 @@ repositories {
 }
 
 dependencies {
-  implementation 'ch.nolix:nolix:1.0.0'
+  implementation 'ch.nolix:nolix:2.0.0'
   implementation 'com.microsoft.sqlserver:mssql-jdbc:13.4.0.jre11'
+  implementation 'com.tngtech.archunit:archunit:1.5.0'
   implementation 'io.netty:netty-all:4.2.17.Final'
 }
 

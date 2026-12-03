@@ -15,7 +15,7 @@ final class ButtonOnSslServerTutorial {
 
   public static void main() {
     // Create a SslServer.
-    final var sslServer = SslServer.forHttpsPortAndDomainAndSSLCertificateFromNolixConfiguration();
+    final var sslServer = SslServer.forHttpsPortAndDomainAndSslCertificateFromNolixConfiguration();
 
     // Add a default Application to the SslServer.
     sslServer.addDefaultApplicationWithNameAndInitialSessionClassAndVoidContext(
