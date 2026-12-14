@@ -14,7 +14,7 @@ final class ResultFutureTutorial {
   }
 
   public static void main() {
-    final var matrix = Matrix.createIdendityMatrixWithLength(3000);
+    final var matrix = Matrix.createIdentityMatrixWithLength(3000);
     final var resultFuture = FlowController.runInBackground(matrix::getRank);
 
     Logger.logInfo("Calculations are made in background.");
